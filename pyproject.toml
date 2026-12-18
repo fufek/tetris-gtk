@@ -4,8 +4,8 @@ version = "0.1.0"
 description = "Classic Tetris game in Python (GTK4 & terminal curses)"
 readme = "README.md"
 requires-python = ">=3.10"
-license = "MIT OR GPL-3.0-or-later"
-license-files = ["LICENSE-MIT", "LICENSE-GPL"]
+license = "MIT OR Apache-2.0 OR GPL-3.0-or-later"
+license-files = ["LICENSE-MIT", "LICENSE-APACHE", "LICENSE-GPL"]
 authors = [
   { name = "fufek" }
 ]

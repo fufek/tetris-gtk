@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-FileCopyrightText: 2026 fufek
-# SPDX-License-Identifier: MIT OR GPL-3.0-or-later
+# SPDX-License-Identifier: MIT OR Apache-2.0 OR GPL-3.0-or-later
 
 # -*- coding: utf-8 -*-
 """Tetris — graficzny interfejs GTK4, natywny pod COSMIC DE.
