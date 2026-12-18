@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 fufek
+# SPDX-License-Identifier: MIT OR GPL-3.0-or-later
+
 # -*- coding: utf-8 -*-
 """Terminalowy Tetris — czysty Python, tylko biblioteka standardowa (curses).
 

@@ -42,3 +42,7 @@ Dual-licensed under either of:
 - [GNU General Public License v3.0](LICENSE-GPL) (`GPL-3.0-or-later`)
 
 at your option.
+
+### Contribution
+
+Unless you explicitly state otherwise, any contribution intentionally submitted for inclusion in the work by you shall be dual-licensed as above, without any additional terms or conditions.
