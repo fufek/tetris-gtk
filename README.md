@@ -47,3 +47,7 @@ at your option.
 ### Contribution
 
 Unless you explicitly state otherwise, any contribution intentionally submitted for inclusion in the work by you shall be tri-licensed as above, without any additional terms or conditions.
+
+## Origin Story
+
+Read how this project was built in a single autonomous AI session: [STORY.md](STORY.md)
