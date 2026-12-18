@@ -34,3 +34,9 @@ python3 -m unittest test_tetris.py
 - **Strzałka w Dół:** szybsze opadanie
 - **Spacja:** natychmiastowe upuszczenie (*hard drop*)
 - **Q / Esc:** wyjście z gry
+
+## Licencja
+
+Projekt udostępniany na podwójnej licencji (do wyboru przez użytkownika):
+- [Licencja MIT](LICENSE-MIT) (`MIT`)
+- [GNU General Public License v3.0](LICENSE-GPL) (`GPL-3.0-or-later`)

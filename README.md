@@ -34,3 +34,11 @@ python3 -m unittest test_tetris.py
 - **Down Arrow:** Soft drop
 - **Space:** Hard drop
 - **Q / Esc:** Quit game
+
+## License
+
+Dual-licensed under either of:
+- [MIT License](LICENSE-MIT) (`MIT`)
+- [GNU General Public License v3.0](LICENSE-GPL) (`GPL-3.0-or-later`)
+
+at your option.
