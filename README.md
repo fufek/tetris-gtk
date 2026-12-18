@@ -1,34 +1,36 @@
+[English](README.md) | [Polski](README.pl.md)
+
 # Tetris (GTK4 & Terminal)
 
-Klasyczna gra Tetris napisana w Pythonie w dwóch wariantach: okienkowym (**GTK4**) oraz terminalowym (**curses**). Projekt powstał przy użyciu Claude Code na systemie Pop!_OS.
+Classic Tetris game written in Python in two variants: windowed (**GTK4**) and terminal (**curses**). Built with Claude Code on Pop!_OS.
 
-## Funkcje
-- Wszystkie 7 standardowych tetromino z systemem obrotu i odbić od ścian (*wall kicks*)
-- Podgląd następnego klocka, punktacja oraz progresja poziomów
-- Dwa tryby uruchamiania: graficzny (`tetris_gtk.py`) i konsolowy (`tetris.py`)
-- Zestaw testów jednostkowych (`test_tetris.py`)
+## Features
+- All 7 standard tetrominoes with rotation and wall kicks
+- Next-piece preview, scoring, and level progression
+- Two run modes: graphical (`tetris_gtk.py`) and console (`tetris.py`)
+- Unit test suite (`test_tetris.py`)
 
-## Uruchomienie
+## Running the Game
 
-### Wersja terminalowa (wymaga tylko standardowej biblioteki Pythona)
+### Terminal version (uses Python standard library only)
 ```bash
 python3 tetris.py
 ```
 
-### Wersja okienkowa GTK4 (Pop!_OS / Ubuntu)
+### Windowed GTK4 version (Pop!_OS / Ubuntu)
 ```bash
 python3 tetris_gtk.py
 ```
-*(Jeśli korzystasz z lokalnych plików typelib GObject Introspection, uruchom przez `GI_TYPELIB_PATH=/tmp/gir-local/usr/lib/x86_64-linux-gnu/girepository-1.0 python3 tetris_gtk.py`).*
+*(If using local GObject Introspection typelib files, run with `GI_TYPELIB_PATH=/tmp/gir-local/usr/lib/x86_64-linux-gnu/girepository-1.0 python3 tetris_gtk.py`).*
 
-### Testy jednostkowe
+### Unit Tests
 ```bash
 python3 -m unittest test_tetris.py
 ```
 
-## Sterowanie
-- **Strzałki Lewo / Prawo:** przesuwanie klocka
-- **Strzałka w Górę:** obrót klocka
-- **Strzałka w Dół:** szybsze opadanie
-- **Spacja:** natychmiastowe upuszczenie (*hard drop*)
-- **Q / Esc:** wyjście z gry
+## Controls
+- **Left / Right Arrows:** Move piece
+- **Up Arrow:** Rotate piece
+- **Down Arrow:** Soft drop
+- **Space:** Hard drop
+- **Q / Esc:** Quit game
