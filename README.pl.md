@@ -37,6 +37,7 @@ python3 -m unittest test_tetris.py
 
 ## Licencja
 
-Projekt udostępniany na podwójnej licencji (do wyboru przez użytkownika):
+Projekt udostępniany na potrójnej licencji (do wyboru przez użytkownika):
 - [Licencja MIT](LICENSE-MIT) (`MIT`)
+- [Apache License 2.0](LICENSE-APACHE) (`Apache-2.0`)
 - [GNU General Public License v3.0](LICENSE-GPL) (`GPL-3.0-or-later`)
