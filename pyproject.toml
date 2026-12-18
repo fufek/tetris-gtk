@@ -1,0 +1,15 @@
+[project]
+name = "tetris-gtk"
+version = "0.1.0"
+description = "Classic Tetris game in Python (GTK4 & terminal curses)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT OR GPL-3.0-or-later"
+license-files = ["LICENSE-MIT", "LICENSE-GPL"]
+authors = [
+  { name = "fufek" }
+]
+
+[project.scripts]
+tetris-cli = "tetris:main"
+tetris-gtk = "tetris_gtk:main"

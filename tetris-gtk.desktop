@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Tetris (GTK4)
+Comment=Classic Tetris game written in Python and GTK4
+Exec=python3 %h/Projects/tetris-gtk/tetris_gtk.py
+Icon=applications-games
+Terminal=false
+Categories=Game;ArcadeGame;
