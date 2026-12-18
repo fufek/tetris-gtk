@@ -1,0 +1,30 @@
+name: Sync Wiki
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "wiki/**"
+      - "STORY.md"
+
+permissions:
+  contents: write
+
+jobs:
+  sync-wiki:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Sync STORY.md into wiki folder
+        run: |
+          mkdir -p wiki
+          if [ -f STORY.md ]; then
+            cp STORY.md wiki/Origin-Story.md
+          fi
+
+      - name: Push to GitHub Wiki
+        uses: Andrew-Chen-Wang/github-wiki-action@v4
+        with:
+          path: wiki
